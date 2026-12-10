@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灵度工坊 · 地址已迁移</title>
+<meta name="robots" content="noindex">
+<script>
+  /* 旧地址（tiku-hub）保留可用：带着查询参数与锚点整体转到新地址 lingdu。
+     这样之前存下的 ?doc=<文件id>、?set=<套号> 收藏也照样能回到原处。 */
+  (function () {
+    var to = "https://medianigray.github.io/lingdu/" + location.search + location.hash;
+    location.replace(to);
+  })();
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    font:15px/1.9 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1d2129;background:#fafafa}
+  .box{max-width:520px;padding:28px 30px;border:1px solid #e5e6eb;border-radius:14px;background:#fff}
+  h1{margin:0 0 10px;font-size:17px;letter-spacing:-.01em}
+  p{margin:0 0 8px;color:#5b6472;font-size:13.5px}
+  a{color:#0a6cff;text-decoration:none;font-family:ui-monospace,Consolas,monospace;font-size:13px;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>灵度工坊 · 地址已迁移</h1>
+  <p>这个旧地址（/tiku-hub/）继续可用，会自动跳到新地址，参数和锚点都带着。</p>
+  <p>没跳过去就点：<a href="https://medianigray.github.io/lingdu/">medianigray.github.io/lingdu/</a></p>
+</div>
+<script>
+  setTimeout(function () {
+    document.querySelector(".box p:last-of-type a").textContent = "medianigray.github.io/lingdu/" + location.search + location.hash;
+    document.querySelector(".box p:last-of-type a").href = "https://medianigray.github.io/lingdu/" + location.search + location.hash;
+  }, 200);
+</script>
+</body>
+</html>
